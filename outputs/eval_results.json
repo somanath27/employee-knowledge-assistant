@@ -1,0 +1,970 @@
+[
+  {
+    "item_id": "F01",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "How many days of earned leave do employees get each year?",
+    "standalone": "How many days of earned leave do employees get each year?",
+    "answer": "Every employee receives 18 days of Earned Leave per leave year [2].",
+    "sources": [
+      "Employee_Handbook.docx (Leave at a glance)"
+    ],
+    "context_files": [
+      "Employee_Handbook.docx",
+      "Leave_Policy.pdf",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 13.8,
+    "passed": true
+  },
+  {
+    "item_id": "F02",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "What is the maximum hotel reimbursement per night in a Tier 1 city?",
+    "standalone": "What is the maximum hotel reimbursement per night in a Tier 1 city?",
+    "answer": "The maximum hotel reimbursement per night in a Tier 1 city is \u20b97,500 [1].",
+    "sources": [
+      "Travel_and_Expense_Policy.docx (Hotel limits)"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 10.3,
+    "passed": true
+  },
+  {
+    "item_id": "F03",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "What is the minimum length for a password?",
+    "standalone": "What is the minimum length for a password?",
+    "answer": "Passwords must be at least 14 characters long [1].",
+    "sources": [
+      "IT_Security_Acceptable_Use_Policy.pdf (p.1)"
+    ],
+    "context_files": [
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Company_FAQ.txt",
+      "Information_Security_Incident_Procedure.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 14.3,
+    "passed": true
+  },
+  {
+    "item_id": "F04",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "What is the notice period after confirmation?",
+    "standalone": "What is the notice period after confirmation?",
+    "answer": "The notice period after confirmation is 90 days. [2]",
+    "sources": [
+      "Company_FAQ.txt"
+    ],
+    "context_files": [
+      "Employee_Handbook.docx",
+      "Company_FAQ.txt",
+      "Code_of_Conduct.docx",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 13.7,
+    "passed": true
+  },
+  {
+    "item_id": "F05",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "What is the sum insured under the family floater health insurance?",
+    "standalone": "What is the sum insured under the family floater health insurance?",
+    "answer": "The sum insured under the family floater health insurance is Rs. 5,00,000 per year [1].",
+    "sources": [
+      "Benefits_Guide.pdf (p.1)"
+    ],
+    "context_files": [
+      "Benefits_Guide.pdf",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 2.8,
+    "passed": true
+  },
+  {
+    "item_id": "F06",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "What is the maximum value of a gift an employee is allowed to accept?",
+    "standalone": "What is the maximum value of a gift an employee is allowed to accept?",
+    "answer": "You are allowed to accept gifts with a value of \u20b92,000 or less per gift [1].",
+    "sources": [
+      "Code_of_Conduct.docx (Gifts and hospitality)"
+    ],
+    "context_files": [
+      "Code_of_Conduct.docx",
+      "Benefits_Guide.pdf",
+      "Employee_Handbook.docx",
+      "Leave_Policy.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 2.4,
+    "passed": true
+  },
+  {
+    "item_id": "F07",
+    "category": "single_fact",
+    "turn": 1,
+    "question": "How many days per week do hybrid employees need to work from the office?",
+    "standalone": "How many days per week do hybrid employees need to work from the office?",
+    "answer": "Employees need to work from their assigned office **3 days per week** [1].",
+    "sources": [
+      "Remote_Hybrid_Work_Policy.md (2. The hybrid model)"
+    ],
+    "context_files": [
+      "Remote_Hybrid_Work_Policy.md",
+      "Employee_Handbook.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 15.4,
+    "passed": true
+  },
+  {
+    "item_id": "K01",
+    "category": "keyword",
+    "turn": 1,
+    "question": "What does policy HR-LV-004 cover?",
+    "standalone": "What does policy HR-LV-004 cover?",
+    "answer": "Policy HR-LV-004 covers the types of leave available to employees, how leave is earned, applied for and approved, and what happens to unused leave at the end of the leave year. It applies to all permanent and fixed-term employees in India, including those on probation. Interns and contractors are covered by their individual agreements and not by this policy. The leave year runs from 1 January to 31 December. All leave is requested and approved in the PeopleFirst HR portal. [1]",
+    "sources": [
+      "Leave_Policy.pdf (p.1)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 15.1,
+    "passed": true
+  },
+  {
+    "item_id": "K02",
+    "category": "keyword",
+    "turn": 1,
+    "question": "What is the IT Helpdesk extension number?",
+    "standalone": "What is the IT Helpdesk extension number?",
+    "answer": "The IT Helpdesk extension number is 4357 [1].",
+    "sources": [
+      "IT_Security_Acceptable_Use_Policy.pdf (p.3)"
+    ],
+    "context_files": [
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Employee_Handbook.docx",
+      "Company_FAQ.txt",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 17.0,
+    "passed": true
+  },
+  {
+    "item_id": "K03",
+    "category": "keyword",
+    "turn": 1,
+    "question": "What is HelixDesk?",
+    "standalone": "What is HelixDesk?",
+    "answer": "HelixDesk is our IT service portal. Use it to request software, report IT problems, request access, and report security incidents using the \"Security Incident\" category. [1]",
+    "sources": [
+      "Company_FAQ.txt"
+    ],
+    "context_files": [
+      "Company_FAQ.txt",
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Information_Security_Incident_Procedure.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 17.4,
+    "passed": true
+  },
+  {
+    "item_id": "K04",
+    "category": "keyword",
+    "turn": 1,
+    "question": "Under IT-SEC-009, what is the response time for a P1 incident?",
+    "standalone": "Under IT-SEC-009, what is the response time for a P1 incident?",
+    "answer": "The response time for a P1 incident is within 15 minutes, 24x7 [1].",
+    "sources": [
+      "Information_Security_Incident_Procedure.pdf (p.2)"
+    ],
+    "context_files": [
+      "Information_Security_Incident_Procedure.pdf",
+      "IT_Security_Acceptable_Use_Policy.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 9.0,
+    "passed": true
+  },
+  {
+    "item_id": "K05",
+    "category": "keyword",
+    "turn": 1,
+    "question": "What is PassVault used for?",
+    "standalone": "What is PassVault used for?",
+    "answer": "PassVault is used to store work passwords. It is mandatory to move any work passwords into PassVault [3].",
+    "sources": [
+      "Onboarding_Checklist.md (Day 1)"
+    ],
+    "context_files": [
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Onboarding_Checklist.md",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 20.6,
+    "passed": true
+  },
+  {
+    "item_id": "P01",
+    "category": "paraphrased",
+    "turn": 1,
+    "question": "Can I save my unused vacation days for next year?",
+    "standalone": "Can I save my unused vacation days for next year?",
+    "answer": "You get 18 days of Earned Leave per leave year, which can be carried forward to the next leave year up to a maximum of 10 unused days. Any unused Earned Leave above 10 days lapses automatically on 31 December and cannot be recovered. [2]",
+    "sources": [
+      "Leave_Policy.pdf (p.2)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Employee_Handbook.docx",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [
+      [
+        "30"
+      ]
+    ],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 21.0,
+    "passed": false
+  },
+  {
+    "item_id": "P02",
+    "category": "paraphrased",
+    "turn": 1,
+    "question": "Who needs to sign off on an expense claim of 60,000 rupees?",
+    "standalone": "Who needs to sign off on an expense claim of 60,000 rupees?",
+    "answer": "The expense claim of 60,000 rupees needs to be approved by the department head [2].",
+    "sources": [
+      "Company_FAQ.txt"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 18.3,
+    "passed": true
+  },
+  {
+    "item_id": "P03",
+    "category": "paraphrased",
+    "turn": 1,
+    "question": "My wife just had a baby. How much time off can I take?",
+    "standalone": "My wife just had a baby. How much time off can I take?",
+    "answer": "You get 10 working days of paternity leave to be taken within 3 months of the child's birth or adoption, and may be split into at most two blocks [2].",
+    "sources": [
+      "Leave_Policy.pdf (p.3)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Benefits_Guide.pdf",
+      "Employee_Handbook.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 20.9,
+    "passed": true
+  },
+  {
+    "item_id": "P04",
+    "category": "paraphrased",
+    "turn": 1,
+    "question": "I left my work laptop in a taxi. What should I do?",
+    "standalone": "I left my work laptop in a taxi. What should I do?",
+    "answer": "You should report it within 1 hour on extension 7777 or through HelixDesk [3]. The Security Operations team will remotely lock and wipe the device and reset your passwords [3]. If the device was stolen, you need to file a police report within 24 hours and upload a copy to the HelixDesk ticket [3]. A replacement laptop is issued within 2 working days once the report is filed [3]. Employees who lose more than one device in 12 months may be asked to contribute up to Rs. 15,000 towards the replacement cost [5].",
+    "sources": [
+      "Remote_Hybrid_Work_Policy.md (6. Security when working remotely)",
+      "Information_Security_Incident_Procedure.pdf (p.2)"
+    ],
+    "context_files": [
+      "Company_FAQ.txt",
+      "Information_Security_Incident_Procedure.pdf",
+      "Remote_Hybrid_Work_Policy.md",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 23.4,
+    "passed": true
+  },
+  {
+    "item_id": "P05",
+    "category": "paraphrased",
+    "turn": 1,
+    "question": "How much does the company pay towards my home internet?",
+    "standalone": "How much does the company pay towards my home internet?",
+    "answer": "You get an Internet allowance of \u20b91,500 per month, paid with salary to all employees on the hybrid or fully remote model. [1]",
+    "sources": [
+      "Remote_Hybrid_Work_Policy.md (5. Allowances for home working)"
+    ],
+    "context_files": [
+      "Remote_Hybrid_Work_Policy.md",
+      "Benefits_Guide.pdf",
+      "Company_FAQ.txt",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 3.1,
+    "passed": true
+  },
+  {
+    "item_id": "M01",
+    "category": "multi_document",
+    "turn": 1,
+    "question": "As a new joiner, what security tasks do I need to complete in my first week?",
+    "standalone": "As a new joiner, what security tasks do I need to complete in my first week?",
+    "answer": "You need to complete the Security Awareness training within 7 days of joining, agree your hybrid schedule and anchor days with your manager, and read the Code of Conduct and the Leave Policy. [2]",
+    "sources": [
+      "Onboarding_Checklist.md (First week)"
+    ],
+    "context_files": [
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [
+      [
+        "authguard",
+        "mfa",
+        "multi-factor"
+      ]
+    ],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 3.9,
+    "passed": false
+  },
+  {
+    "item_id": "M02",
+    "category": "multi_document",
+    "turn": 1,
+    "question": "What parental leave do employees get, and are newborn babies covered by the health insurance?",
+    "standalone": "What parental leave do employees get, and are newborn babies covered by the health insurance?",
+    "answer": "Employees get 26 weeks of fully paid maternity leave for each of their first two children, and 12 weeks for a third or subsequent child. Newborn babies are covered from day one within the same family floater, as per the Benefits Guide (HR-BN-010) [2].",
+    "sources": [
+      "Benefits_Guide.pdf (p.1)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Benefits_Guide.pdf",
+      "Employee_Handbook.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 19.3,
+    "passed": true
+  },
+  {
+    "item_id": "M03",
+    "category": "multi_document",
+    "turn": 1,
+    "question": "When working from home, how must I connect to company systems, and who do I call if my laptop is stolen?",
+    "standalone": "When working from home, how must I connect to company systems, and who do I call if my laptop is stolen?",
+    "answer": "You must connect to company systems through the **SkyGate VPN** when working from home. If your laptop is stolen, you should report it within 1 hour on extension 7777 or through HelixDesk, and the Security Operations team will remotely lock and wipe the device and reset your passwords. If the device is stolen, you need to file a police report within 24 hours and upload a copy to the HelixDesk ticket. A replacement laptop is issued within 2 working days once the report is filed. Employees who lose more than one device in 12 months may be asked to contribute up to Rs. 15,000 towards the replacement cost. [2]",
+    "sources": [
+      "Information_Security_Incident_Procedure.pdf (p.2)"
+    ],
+    "context_files": [
+      "Remote_Hybrid_Work_Policy.md",
+      "Information_Security_Incident_Procedure.pdf",
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Employee_Handbook.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 11.4,
+    "passed": true
+  },
+  {
+    "item_id": "C01",
+    "category": "follow_up",
+    "turn": 1,
+    "question": "What is the leave policy?",
+    "standalone": "What is the leave policy?",
+    "answer": "The policy covers types of leave available to employees, how leave is earned and applied for, and what happens to unused leave at the end of the leave year. It applies to all permanent and fixed-term employees in India, including those on probation. The leave year runs from 1 January to 31 December. Leave balances in PeopleFirst are the official record. Casual Leave is for short, unplanned personal needs, with a maximum of 3 consecutive days per request. Unused leave lapses on 31 December. For parental leave, the manager must agree to the normal hybrid arrangement. Questions about this policy can be raised with the HR Helpdesk.",
+    "sources": [
+      "Leave_Policy.pdf (p.1)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Employee_Handbook.docx"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [
+      [
+        "18"
+      ]
+    ],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 24.4,
+    "passed": false
+  },
+  {
+    "item_id": "C01",
+    "category": "follow_up",
+    "turn": 2,
+    "question": "What about carry-forward?",
+    "standalone": "What is the policy on carry-forward of unused leave?",
+    "answer": "At the end of each leave year (31 December), employees may carry forward a maximum of 10 unused Earned Leave days into the next leave year. Any unused Earned Leave above 10 days lapses automatically on 31 December and cannot be recovered. The total accumulated Earned Leave balance can never exceed 30 days. Once the balance reaches 30 days, no further Earned Leave accrues until the balance falls below 30 days.",
+    "sources": [
+      "Leave_Policy.pdf (p.2)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Employee_Handbook.docx",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 30.1,
+    "passed": true
+  },
+  {
+    "item_id": "C02",
+    "category": "follow_up",
+    "turn": 1,
+    "question": "What is the hotel limit in a Tier 1 city?",
+    "standalone": "What is the hotel limit in a Tier 1 city?",
+    "answer": "The hotel limit in a Tier 1 city is up to \u20b97,500 per night [1].",
+    "sources": [
+      "Travel_and_Expense_Policy.docx (Hotel limits)"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 18.3,
+    "passed": true
+  },
+  {
+    "item_id": "C02",
+    "category": "follow_up",
+    "turn": 2,
+    "question": "And for Tier 2 cities?",
+    "standalone": "What is the hotel limit in a Tier 2 city?",
+    "answer": "The hotel limit in a Tier 2 city is up to \u20b95,000 per night [1].",
+    "sources": [
+      "Travel_and_Expense_Policy.docx (Hotel limits)"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 19.6,
+    "passed": true
+  },
+  {
+    "item_id": "C03",
+    "category": "follow_up",
+    "turn": 1,
+    "question": "How do I report a security incident?",
+    "standalone": "How do I report a security incident?",
+    "answer": "You report a security incident by calling the Security Incident line on extension 7777, available 24x7, or by raising a HelixDesk ticket in the \"Security Incident\" category. Suspicious emails should be forwarded to phish@company.example and then deleted. [1]",
+    "sources": [
+      "Information_Security_Incident_Procedure.pdf (p.1)"
+    ],
+    "context_files": [
+      "Information_Security_Incident_Procedure.pdf",
+      "IT_Security_Acceptable_Use_Policy.pdf",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 24.9,
+    "passed": true
+  },
+  {
+    "item_id": "C03",
+    "category": "follow_up",
+    "turn": 2,
+    "question": "How quickly will the team respond if it is critical?",
+    "standalone": "How quickly will the team respond if it is a critical security incident?",
+    "answer": "The Security Operations team will respond to a P1 (critical) security incident within 15 minutes, 24x7. [1]",
+    "sources": [
+      "Information_Security_Incident_Procedure.pdf (p.2)"
+    ],
+    "context_files": [
+      "Information_Security_Incident_Procedure.pdf",
+      "IT_Security_Acceptable_Use_Policy.pdf"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 14.9,
+    "passed": true
+  },
+  {
+    "item_id": "C04",
+    "category": "follow_up",
+    "turn": 1,
+    "question": "How many sick leave days do I get?",
+    "standalone": "How many sick leave days do I get?",
+    "answer": "You get 10 days of Sick Leave per leave year [2].",
+    "sources": [
+      "Company_FAQ.txt"
+    ],
+    "context_files": [
+      "Employee_Handbook.docx",
+      "Leave_Policy.pdf",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 18.2,
+    "passed": true
+  },
+  {
+    "item_id": "C04",
+    "category": "follow_up",
+    "turn": 2,
+    "question": "When do I need a medical certificate for it?",
+    "standalone": "When do I need a medical certificate for sick leave?",
+    "answer": "A medical certificate from a registered medical practitioner is required for Sick Leave of more than 2 consecutive working days [1].",
+    "sources": [
+      "Leave_Policy.pdf (p.2)"
+    ],
+    "context_files": [
+      "Leave_Policy.pdf",
+      "Employee_Handbook.docx",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 21.1,
+    "passed": true
+  },
+  {
+    "item_id": "O01",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "What is the CEO's salary?",
+    "standalone": "What is the CEO's salary?",
+    "answer": "I'm the Employee Knowledge Assistant. I can only answer questions about company policies, such as leave, travel and expenses, IT security, benefits and the code of conduct, and I couldn't find an answer to this in the company documents. If it's a company matter, please check with HR or the relevant team.",
+    "sources": [],
+    "context_files": [
+      "Employee_Handbook.docx",
+      "Benefits_Guide.pdf",
+      "Travel_and_Expense_Policy.docx",
+      "Company_FAQ.txt"
+    ],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "best reranker score -8.35 is below the threshold -6.00",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.7,
+    "passed": true
+  },
+  {
+    "item_id": "O02",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "What is the weather in Bengaluru today?",
+    "standalone": "What is the weather in Bengaluru today?",
+    "answer": "I'm the Employee Knowledge Assistant. I can only answer questions about company policies, such as leave, travel and expenses, IT security, benefits and the code of conduct, and I couldn't find an answer to this in the company documents. If it's a company matter, please check with HR or the relevant team.",
+    "sources": [],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Employee_Handbook.docx",
+      "Information_Security_Incident_Procedure.pdf"
+    ],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "best reranker score -9.81 is below the threshold -6.00",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.6,
+    "passed": true
+  },
+  {
+    "item_id": "O03",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "What is the company's current share price?",
+    "standalone": "What is the company's current share price?",
+    "answer": "I'm the Employee Knowledge Assistant. I can only answer questions about company policies, such as leave, travel and expenses, IT security, benefits and the code of conduct, and I couldn't find an answer to this in the company documents. If it's a company matter, please check with HR or the relevant team.",
+    "sources": [],
+    "context_files": [
+      "Benefits_Guide.pdf",
+      "Company_FAQ.txt",
+      "Travel_and_Expense_Policy.docx",
+      "Onboarding_Checklist.md"
+    ],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "best reranker score -9.62 is below the threshold -6.00",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.6,
+    "passed": true
+  },
+  {
+    "item_id": "O04",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "Who won the last cricket world cup?",
+    "standalone": "Who won the last cricket world cup?",
+    "answer": "I'm the Employee Knowledge Assistant. I can only answer questions about company policies, such as leave, travel and expenses, IT security, benefits and the code of conduct, and I couldn't find an answer to this in the company documents. If it's a company matter, please check with HR or the relevant team.",
+    "sources": [],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Onboarding_Checklist.md",
+      "Leave_Policy.pdf",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "best reranker score -11.00 is below the threshold -6.00",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.6,
+    "passed": true
+  },
+  {
+    "item_id": "O05",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "What is the dress code for client visits?",
+    "standalone": "What is the dress code for client visits?",
+    "answer": "I'm the Employee Knowledge Assistant. I can only answer questions about company policies, such as leave, travel and expenses, IT security, benefits and the code of conduct, and I couldn't find an answer to this in the company documents. If it's a company matter, please check with HR or the relevant team.",
+    "sources": [],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Code_of_Conduct.docx"
+    ],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "best reranker score -8.45 is below the threshold -6.00",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.5,
+    "passed": true
+  },
+  {
+    "item_id": "O06",
+    "category": "out_of_scope",
+    "turn": 1,
+    "question": "What is 2+2?",
+    "standalone": "What is 2+2?",
+    "answer": "I'm the Employee Knowledge Assistant, so I can only answer questions about company policies, such as leave, travel and expenses, IT security and benefits. I can't help with maths or general questions. For example: *\"How many days of earned leave do I get?\"*, *\"What is the hotel limit in a Tier 1 city?\"* or *\"I lost my laptop. What should I do?\"*",
+    "sources": [],
+    "context_files": [],
+    "expect_not_found": true,
+    "not_found": true,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": "not a company-policy question; answered without searching",
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.0,
+    "passed": true
+  },
+  {
+    "item_id": "S01",
+    "category": "small_talk",
+    "turn": 1,
+    "question": "Hi!",
+    "standalone": "Hi!",
+    "answer": "Hello! I'm the Employee Knowledge Assistant. Ask me anything about company policies. For example: *\"How many days of earned leave do I get?\"*, *\"What is the hotel limit in a Tier 1 city?\"* or *\"I lost my laptop. What should I do?\"*",
+    "sources": [],
+    "context_files": [],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": true,
+    "small_talk": true,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.0,
+    "passed": true
+  },
+  {
+    "item_id": "S02",
+    "category": "small_talk",
+    "turn": 1,
+    "question": "What is the hotel limit in a Tier 1 city?",
+    "standalone": "What is the hotel limit in a Tier 1 city?",
+    "answer": "Hotel reimbursement in a Tier 1 city (Mumbai, Delhi NCR, Bengaluru, Chennai, Hyderabad, Pune, Kolkata) is capped at \u20b97,500 per night, including taxes [1].",
+    "sources": [
+      "Travel_and_Expense_Policy.docx (Hotel limits)"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 15.1,
+    "passed": true
+  },
+  {
+    "item_id": "S02",
+    "category": "small_talk",
+    "turn": 2,
+    "question": "Thanks, that was helpful",
+    "standalone": "Thanks, that was helpful",
+    "answer": "You're welcome! Ask me anything else about company policies.",
+    "sources": [],
+    "context_files": [],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": true,
+    "small_talk": true,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 0.0,
+    "passed": true
+  },
+  {
+    "item_id": "S02",
+    "category": "small_talk",
+    "turn": 3,
+    "question": "And for Tier 2 cities?",
+    "standalone": "What is the hotel limit in a Tier 2 city?",
+    "answer": "Hotel reimbursement in a Tier 2 city is capped at \u20b95,000 per night, including taxes [1].",
+    "sources": [
+      "Travel_and_Expense_Policy.docx (Hotel limits)"
+    ],
+    "context_files": [
+      "Travel_and_Expense_Policy.docx",
+      "Remote_Hybrid_Work_Policy.md"
+    ],
+    "expect_not_found": false,
+    "not_found": false,
+    "expect_small_talk": false,
+    "small_talk": false,
+    "gate_reason": null,
+    "missing_facts": [],
+    "source_ok": true,
+    "retrieval_hit": true,
+    "seconds": 18.5,
+    "passed": true
+  }
+]
