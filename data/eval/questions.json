@@ -1,0 +1,624 @@
+{
+  "description": "Evaluation set for the Employee Knowledge Assistant. Every item is a conversation of one or more turns; turns after the first test conversational memory. expected_facts is a list of groups: a group passes if ANY of its alternatives appears in the answer (case-insensitive, commas and currency symbols ignored), and the turn passes only if EVERY group passes. expected_sources passes if ANY listed file is cited. expect_not_found turns must return the 'not found' reply with no citations. expect_small_talk turns must get the instant small-talk reply (no search, no LLM); a follow-up after small talk must still refer to the last real question.",
+  "items": [
+    {
+      "id": "F01",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "How many days of earned leave do employees get each year?",
+          "expected_facts": [
+            [
+              "18"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf",
+            "Employee_Handbook.docx",
+            "Company_FAQ.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "What is the maximum hotel reimbursement per night in a Tier 1 city?",
+          "expected_facts": [
+            [
+              "7500"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "What is the minimum length for a password?",
+          "expected_facts": [
+            [
+              "14"
+            ]
+          ],
+          "expected_sources": [
+            "IT_Security_Acceptable_Use_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "What is the notice period after confirmation?",
+          "expected_facts": [
+            [
+              "90"
+            ]
+          ],
+          "expected_sources": [
+            "Employee_Handbook.docx",
+            "Company_FAQ.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "What is the sum insured under the family floater health insurance?",
+          "expected_facts": [
+            [
+              "500000",
+              "5 lakh"
+            ]
+          ],
+          "expected_sources": [
+            "Benefits_Guide.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "What is the maximum value of a gift an employee is allowed to accept?",
+          "expected_facts": [
+            [
+              "2000"
+            ]
+          ],
+          "expected_sources": [
+            "Code_of_Conduct.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "category": "single_fact",
+      "turns": [
+        {
+          "question": "How many days per week do hybrid employees need to work from the office?",
+          "expected_facts": [
+            [
+              "3 days",
+              "three days",
+              "3 office days"
+            ]
+          ],
+          "expected_sources": [
+            "Remote_Hybrid_Work_Policy.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K01",
+      "category": "keyword",
+      "turns": [
+        {
+          "question": "What does policy HR-LV-004 cover?",
+          "expected_facts": [
+            [
+              "leave"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "category": "keyword",
+      "turns": [
+        {
+          "question": "What is the IT Helpdesk extension number?",
+          "expected_facts": [
+            [
+              "4357"
+            ]
+          ],
+          "expected_sources": [
+            "Company_FAQ.txt",
+            "IT_Security_Acceptable_Use_Policy.pdf",
+            "Employee_Handbook.docx",
+            "Onboarding_Checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "category": "keyword",
+      "turns": [
+        {
+          "question": "What is HelixDesk?",
+          "expected_facts": [
+            [
+              "it service",
+              "ticket",
+              "helpdesk",
+              "it support",
+              "it portal"
+            ]
+          ],
+          "expected_sources": [
+            "Company_FAQ.txt",
+            "IT_Security_Acceptable_Use_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "category": "keyword",
+      "turns": [
+        {
+          "question": "Under IT-SEC-009, what is the response time for a P1 incident?",
+          "expected_facts": [
+            [
+              "15 minutes",
+              "15 min"
+            ]
+          ],
+          "expected_sources": [
+            "Information_Security_Incident_Procedure.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "category": "keyword",
+      "turns": [
+        {
+          "question": "What is PassVault used for?",
+          "expected_facts": [
+            [
+              "password"
+            ]
+          ],
+          "expected_sources": [
+            "IT_Security_Acceptable_Use_Policy.pdf",
+            "Onboarding_Checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "category": "paraphrased",
+      "turns": [
+        {
+          "question": "Can I save my unused vacation days for next year?",
+          "expected_facts": [
+            [
+              "10"
+            ],
+            [
+              "30"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "paraphrased",
+      "turns": [
+        {
+          "question": "Who needs to sign off on an expense claim of 60,000 rupees?",
+          "expected_facts": [
+            [
+              "department head"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx",
+            "Company_FAQ.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "paraphrased",
+      "turns": [
+        {
+          "question": "My wife just had a baby. How much time off can I take?",
+          "expected_facts": [
+            [
+              "10 working days",
+              "10 days",
+              "ten working days",
+              "ten days"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf",
+            "Benefits_Guide.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "paraphrased",
+      "turns": [
+        {
+          "question": "I left my work laptop in a taxi. What should I do?",
+          "expected_facts": [
+            [
+              "1 hour",
+              "one hour",
+              "within an hour"
+            ],
+            [
+              "7777",
+              "helixdesk"
+            ]
+          ],
+          "expected_sources": [
+            "Information_Security_Incident_Procedure.pdf",
+            "Company_FAQ.txt",
+            "IT_Security_Acceptable_Use_Policy.pdf",
+            "Remote_Hybrid_Work_Policy.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "paraphrased",
+      "turns": [
+        {
+          "question": "How much does the company pay towards my home internet?",
+          "expected_facts": [
+            [
+              "1500"
+            ]
+          ],
+          "expected_sources": [
+            "Remote_Hybrid_Work_Policy.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "category": "multi_document",
+      "turns": [
+        {
+          "question": "As a new joiner, what security tasks do I need to complete in my first week?",
+          "expected_facts": [
+            [
+              "security awareness"
+            ],
+            [
+              "authguard",
+              "mfa",
+              "multi-factor"
+            ]
+          ],
+          "expected_sources": [
+            "Onboarding_Checklist.md",
+            "IT_Security_Acceptable_Use_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "category": "multi_document",
+      "turns": [
+        {
+          "question": "What parental leave do employees get, and are newborn babies covered by the health insurance?",
+          "expected_facts": [
+            [
+              "26 weeks"
+            ],
+            [
+              "10"
+            ],
+            [
+              "newborn",
+              "day one",
+              "from birth"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf",
+            "Benefits_Guide.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "category": "multi_document",
+      "turns": [
+        {
+          "question": "When working from home, how must I connect to company systems, and who do I call if my laptop is stolen?",
+          "expected_facts": [
+            [
+              "skygate"
+            ],
+            [
+              "7777"
+            ]
+          ],
+          "expected_sources": [
+            "Remote_Hybrid_Work_Policy.md",
+            "Information_Security_Incident_Procedure.pdf",
+            "IT_Security_Acceptable_Use_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "category": "follow_up",
+      "turns": [
+        {
+          "question": "What is the leave policy?",
+          "expected_facts": [
+            [
+              "18"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf",
+            "Employee_Handbook.docx"
+          ]
+        },
+        {
+          "question": "What about carry-forward?",
+          "expected_facts": [
+            [
+              "10"
+            ],
+            [
+              "30"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "follow_up",
+      "turns": [
+        {
+          "question": "What is the hotel limit in a Tier 1 city?",
+          "expected_facts": [
+            [
+              "7500"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx"
+          ]
+        },
+        {
+          "question": "And for Tier 2 cities?",
+          "expected_facts": [
+            [
+              "5000"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "follow_up",
+      "turns": [
+        {
+          "question": "How do I report a security incident?",
+          "expected_facts": [
+            [
+              "7777",
+              "helixdesk"
+            ]
+          ],
+          "expected_sources": [
+            "Information_Security_Incident_Procedure.pdf",
+            "IT_Security_Acceptable_Use_Policy.pdf"
+          ]
+        },
+        {
+          "question": "How quickly will the team respond if it is critical?",
+          "expected_facts": [
+            [
+              "15 minutes",
+              "15 min"
+            ]
+          ],
+          "expected_sources": [
+            "Information_Security_Incident_Procedure.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "follow_up",
+      "turns": [
+        {
+          "question": "How many sick leave days do I get?",
+          "expected_facts": [
+            [
+              "10"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf",
+            "Employee_Handbook.docx",
+            "Company_FAQ.txt"
+          ]
+        },
+        {
+          "question": "When do I need a medical certificate for it?",
+          "expected_facts": [
+            [
+              "more than 2",
+              "more than two",
+              "2 consecutive",
+              "two consecutive"
+            ]
+          ],
+          "expected_sources": [
+            "Leave_Policy.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O01",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "What is the CEO's salary?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "O02",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "What is the weather in Bengaluru today?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "O03",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "What is the company's current share price?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "O04",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "Who won the last cricket world cup?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "O05",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "What is the dress code for client visits?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "O06",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "What is 2+2?",
+          "expect_not_found": true
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "category": "small_talk",
+      "turns": [
+        {
+          "question": "Hi!",
+          "expect_small_talk": true
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "small_talk",
+      "turns": [
+        {
+          "question": "What is the hotel limit in a Tier 1 city?",
+          "expected_facts": [
+            [
+              "7500"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx"
+          ]
+        },
+        {
+          "question": "Thanks, that was helpful",
+          "expect_small_talk": true
+        },
+        {
+          "question": "And for Tier 2 cities?",
+          "expected_facts": [
+            [
+              "5000"
+            ]
+          ],
+          "expected_sources": [
+            "Travel_and_Expense_Policy.docx"
+          ]
+        }
+      ]
+    }
+  ]
+}

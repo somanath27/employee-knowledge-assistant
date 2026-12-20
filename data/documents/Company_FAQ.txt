@@ -1,0 +1,70 @@
+EMPLOYEE FAQ - FREQUENTLY ASKED QUESTIONS
+Document code: GEN-FAQ-001 | Last updated: 1 April 2026 | Owner: People Operations
+Sample document created for a training project. Fictional content: not the policy of any real organisation.
+
+GENERAL
+
+Q: Where can I find office addresses and the holiday calendar?
+A: In the PeopleFirst HR portal, under Company Information. Offices are open from 8:00 AM to 9:00 PM on working days.
+
+Q: What are the office hours?
+A: Office hours are 9:30 AM to 6:30 PM, and core collaboration hours are 11:00 AM to 4:00 PM. See the Employee Handbook (HR-HB-001).
+
+PAY AND HR
+
+Q: When is salary paid?
+A: On the last working day of every month. Payslips are available in PeopleFirst.
+
+Q: What is the notice period?
+A: 30 days during probation and 90 days after confirmation. Director roles and above have a 120-day notice period.
+
+Q: How many holidays do we get?
+A: 12 fixed public holidays and 2 floating holidays each year. The holiday calendar for the next year is published in PeopleFirst every December.
+
+Q: How many leave days do I get?
+A: 18 days of Earned Leave, 8 days of Casual Leave and 10 days of Sick Leave per year. The full rules, including carry-forward, are in the Leave Policy (HR-LV-004).
+
+Q: Where do I apply for leave?
+A: In the PeopleFirst HR portal. Your manager approves it within 3 working days.
+
+EXPENSES AND TRAVEL
+
+Q: Where do I submit expense claims?
+A: In ExpenseHub, within 30 days of the expense or trip. Receipts are needed for anything above Rs. 500.
+
+Q: Who approves my expense claim?
+A: Your reporting manager approves claims up to Rs. 25,000. Larger claims go to the department head, and claims above Rs. 1,00,000 go to the CFO. See the Travel and Expense Policy (FIN-TE-007).
+
+Q: How do I book business travel?
+A: Through the TravelDesk portal, at least 7 days ahead for domestic trips and 21 days ahead for international trips.
+
+IT AND SECURITY
+
+Q: How do I contact the IT Helpdesk?
+A: Call extension 4357 (it spells HELP) or raise a ticket in the HelixDesk portal. The IT Helpdesk is available from 8:00 AM to 10:00 PM, Monday to Saturday.
+
+Q: What is HelixDesk?
+A: HelixDesk is our IT service portal. Use it to request software, report IT problems, request access, and report security incidents using the "Security Incident" category.
+
+Q: I forgot my password. What should I do?
+A: Use the self-service reset on the sign-in page with your AuthGuard app, or call the IT Helpdesk on extension 4357. Never share your password with anyone, including IT staff.
+
+Q: I received a suspicious email. What should I do?
+A: Do not click any links. Forward it to phish@company.example and then delete it.
+
+Q: I lost my laptop. What do I do?
+A: Report it within 1 hour by calling extension 7777 (24x7) or through HelixDesk. See the Information Security Incident Procedure (IT-SEC-009).
+
+Q: Can I use ChatGPT or other public AI tools for work?
+A: Not with company or customer data. Only the approved internal AI assistant may be used with company data (IT-SEC-002).
+
+OFFICE FACILITIES
+
+Q: Is there a cafeteria?
+A: Yes. Every office has a cafeteria serving breakfast and lunch. Meals are paid for with the meal card, which is loaded with Rs. 2,200 every month.
+
+Q: Is parking available?
+A: Two-wheeler parking is free for all employees. Car parking is limited and is allocated on a first-come, first-served basis through the Facilities desk.
+
+Q: I lost my access badge. What do I do?
+A: Report it to the Facilities desk and to the Security Incident line on extension 7777. A replacement badge costs Rs. 300.
